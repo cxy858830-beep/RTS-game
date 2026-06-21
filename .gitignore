@@ -1,0 +1,19 @@
+.DS_Store
+*.o
+*.obj
+*.dSYM/
+
+# Local build outputs
+/rts_game
+/build_main
+/src/main
+*.exe
+
+# Runtime logs
+/projectile_log.txt
+/src/projectile_log.txt
+
+# Do not commit copied system fonts.
+/assets/fonts/*.ttc
+/assets/fonts/*.otf
+/assets/fonts/*.ttf
