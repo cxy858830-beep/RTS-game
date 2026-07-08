@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RTS Web Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <canvas id="game" aria-label="RTS Web Prototype"></canvas>
+    <section class="control-strip" aria-label="游戏设置">
+      <label>
+        图像
+        <select id="visualStyle">
+          <option value="cartoon">卡通图标</option>
+          <option value="scifi">科幻装甲</option>
+          <option value="tactical">战术军规</option>
+          <option value="neon">霓虹线框</option>
+          <option value="spaceOpera">银河星战</option>
+          <option value="pixelDreadnought">像素战舰</option>
+        </select>
+      </label>
+      <label>
+        音效
+        <select id="soundPreset">
+          <option value="classic">经典战场</option>
+          <option value="scifi">科幻脉冲</option>
+          <option value="arcade">街机清脆</option>
+        </select>
+      </label>
+      <label>
+        AI
+        <select id="aiDifficulty">
+          <option value="easy">简单</option>
+          <option value="normal">普通</option>
+          <option value="hard">困难</option>
+          <option value="expert">专家</option>
+          <option value="nightmare">噩梦</option>
+          <option value="death">死亡</option>
+        </select>
+      </label>
+      <label class="toggle-line">
+        <input id="soundEnabled" type="checkbox" checked>
+        声音
+      </label>
+      <label class="volume-line">
+        音量
+        <input id="volume" type="range" min="0" max="1" step="0.05" value="0.55">
+      </label>
+    </section>
+  </main>
+
+  <script src="src/config.js?v=ai-difficulty-1"></script>
+  <script src="src/assets.js?v=ai-difficulty-1"></script>
+  <script src="src/audio.js?v=ai-difficulty-1"></script>
+  <script src="src/state.js?v=ai-difficulty-1"></script>
+  <script src="src/simulation.js?v=ai-difficulty-1"></script>
+  <script src="src/renderer.js?v=ai-difficulty-1"></script>
+  <script src="src/input.js?v=ai-difficulty-1"></script>
+  <script src="src/main.js?v=ai-difficulty-1"></script>
+</body>
+</html>
